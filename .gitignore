@@ -1,0 +1,28 @@
+# Local JDK folder
+oracleJdk-26/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+
+# IDE-specific folders
+.vscode/
+.idea/
+.settings/
+.classpath
+.project
+
+# Build artifacts
+target/
+build/
+out/
+
+# Logs and system files
+*.log
+.DS_Store
+hs_err_pid*

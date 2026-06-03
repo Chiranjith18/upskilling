@@ -1,0 +1,16 @@
+Dataset Description
+The competition data comprises horizontal well trajectories and vertical reference logs (Typewells) used for geological prediction. Your goal is to predict the TVT (True Vertical Thickness) for the evaluation zone of each horizontal well.
+
+The data is organized into train/ and test/ directories, where each well is identified by a unique 8-character hash (e.g., 015fe0d2).
+
+File and Field Information
+train/ Contains the training data. Each well has three associated files:
+
+{WELLNAME}__horizontal_well.csv - Trajectory, geological surfaces, and log data.
+WELLNAME - unique identifier for the well.
+MD - Measured Depth (ft): The total length of the wellbore from the surface.
+X - Easting (ft): Spatial coordinate in the horizontal plane.
+Y - Northing (ft): Spatial coordinate in the horizontal plane.
+Z - True Vertical Depth (ft): The vertical distance below sea level.
+ANCC, ASTNU, ASTNL, EGFDU, EGFDL, BUDA - Predicted depth of various geological formations (Training only).
+TVT - True Vertical Thickness (ft): The manually interpreted geological position for each 1 ft of the lateral well. This is the target variable (Training only).
